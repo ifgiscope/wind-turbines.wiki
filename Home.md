@@ -8,3 +8,6 @@ npm run start
 http-server -c-1
 
 
+# neu bauen
+npm run build 
+- aus dem root folder 
